@@ -1,0 +1,62 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Electron
+out/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model weights (optional - comment out if you want to include them)
+# *.pt
+
+# Dataset images (too large for GitHub)
+backend/DATASETS/train/images/
+backend/DATASETS/val/images/
+backend/DATASETS/test/images/
+
+# Keep labels but ignore images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Training outputs (can be large)
+backend/DATASETS/runs/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

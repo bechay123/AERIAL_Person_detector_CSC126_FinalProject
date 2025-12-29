@@ -1,0 +1,29 @@
+# Core ML/CV Libraries
+ultralytics>=8.0.0      # YOLOv8/v11 framework for object detection
+opencv-python>=4.8.0    # Computer vision and image processing
+torch>=2.0.0           # PyTorch deep learning framework
+torchvision>=0.15.0    # PyTorch vision utilities and models
+
+# Web Framework
+flask>=2.3.0           # Lightweight web server framework
+flask-cors>=4.0.0      # Cross-Origin Resource Sharing support
+
+# Data Processing
+numpy>=1.24.0          # Numerical computing and array operations
+Pillow>=10.0.0         # Image processing library (PIL fork)
+
+# Visualization and Analysis
+matplotlib>=3.7.0      # Plotting and data visualization
+seaborn>=0.12.0        # Statistical data visualization
+scikit-learn>=1.3.0    # Machine learning utilities and metrics
+
+# Optional but Recommended
+# For GPU acceleration (if you have NVIDIA GPU):
+# torch with CUDA support - install separately with:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# System Requirements:
+# - Python 3.8 - 3.11 (3.10 recommended)
+# - pip >= 21.0
+# - At least 4GB RAM (8GB recommended)
+# - GPU with CUDA support recommended for faster inference

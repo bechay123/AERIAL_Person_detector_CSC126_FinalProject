@@ -1,0 +1,16 @@
+names:
+- civilian
+- soldier
+nc: 2
+path: /content/DATASETS
+roboflow:
+  license: CC BY 4.0
+  project: csc126-final
+  url: https://universe.roboflow.com/training/csc126-finals/dataset/1
+  version: 1
+  workspace: training
+test: test/images
+train: train/images
+val: val/images
+
+urls: https://universe.roboflow.com/carlapit/human-drone-shots/browse?queryText=&pageSize=50&startingIndex=0&browseQuery=true     :        https://universe.roboflow.com/militarypersons/uav-person-3
